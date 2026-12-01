@@ -224,26 +224,28 @@ ClusterFlow is an intelligent web platform that automates the full clustering pi
 
 
 ### FridAI
-> Develop a no-code web app that lets anyone build, train, and deploy machine learning models through a simple and intuitive visual interface.
+> A no-code machine learning app that runs entirely in your browser: explore data, train models and make predictions without writing a single line of code.
 
-<a href='https://github.com/Jotis86/FridAI' target='_blank'>
+<a href='https://fridai-web.vercel.app' target='_blank'>
   <img align='left' width='150px' src='https://github.com/Jotis86/Images/blob/main/frida.png' alt='FridAI' />
-</a> 
+</a>
 
-[![GitHub Repo](https://img.shields.io/badge/FridAI-gray?style=for-the-badge&logo=github)](https://github.com/Jotis86/FridAI)
-[![🎥 Video Demo](https://img.shields.io/badge/🎥%20Video%20Demo-gray?style=for-the-badge&logo=google-drive&logoColor=white)](https://drive.google.com/file/d/1brcOBgk6kUggriOfUoledabRM4oEMsjO/view?usp=share_link)
+[![GitHub Repo](https://img.shields.io/badge/FridAI-gray?style=for-the-badge&logo=github)](https://github.com/Jotis86/Fridai_web)
+[![🚀 Live Demo](https://img.shields.io/badge/🚀%20Live%20Demo-gray?style=for-the-badge&logo=vercel&logoColor=white)](https://fridai-web.vercel.app)
 
-FridAI is an interactive web app that democratizes machine learning by allowing anyone to build, train, and deploy predictive models without writing a single line of code. From data exploration to model deployment, FridAI handles the entire machine learning workflow through an intuitive, visual interface that makes AI accessible to all.<br>
+FridAI makes machine learning accessible to anyone. Upload a CSV or pick a sample dataset, explore it visually, train classification or regression models with cross-validation and class balancing, then test predictions and run what-if analysis. Python runs in the browser via WebAssembly, so there is no server and your data never leaves your device.<br>
 
 [![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54)](https://www.python.org/)
+[![Pyodide](https://img.shields.io/badge/Pyodide-306998?style=flat-square&logo=webassembly&logoColor=white)](https://pyodide.org/)
 [![Pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)](https://pandas.pydata.org/)
-[![Matplotlib](https://img.shields.io/badge/Matplotlib-ffffff?style=flat-square&logo=Matplotlib&logoColor=black)](https://matplotlib.org/)
-[![Seaborn](https://img.shields.io/badge/Seaborn-4E9CAF?style=flat-square&logo=seaborn&logoColor=white)](https://seaborn.pydata.org/)
-[![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)](https://streamlit.io/)
 [![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)](https://scikit-learn.org/)
-[![Git](https://img.shields.io/badge/git-F05033?style=flat-square&logo=git&logoColor=white)](https://git-scm.com/)
-[![GitHub](https://img.shields.io/badge/github-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/)
-[![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7?style=flat-square&logo=visual-studio-code&logoColor=white)](https://code.visualstudio.com/)
+[![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)](https://react.dev/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)](https://vite.dev/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8)](https://tailwindcss.com/)
+[![ECharts](https://img.shields.io/badge/ECharts-AA344D?style=flat-square&logo=apacheecharts&logoColor=white)](https://echarts.apache.org/)
+[![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)](https://vercel.com/)
+[![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)](https://github.com/features/actions)
 
 
 ### Cleanly
