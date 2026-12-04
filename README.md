@@ -33,22 +33,40 @@ Most of my work is in Python: RAG systems, AI agents, and the APIs around them (
 
 ## 🌟 Featured Projects
 
-### Cerebro y Código
-> Interactive lessons on how AI works inside.
+### dgt-cli
+> Ask Claude about traffic in Spain, with real data.
 
-<a href="https://cerebrocodigo.vercel.app"><img align="left" width="150" src="https://raw.githubusercontent.com/Jotis86/Jotis86/main/images/cerebroycodigo.png" alt="Cerebro y Código" /></a>
+<a href="https://github.com/Jotis86/dgt_cli"><img align="left" width="150" src="https://raw.githubusercontent.com/Jotis86/Jotis86/main/images/dgt.png" alt="dgt-cli" /></a>
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-gray?style=for-the-badge&logo=vercel)](https://cerebrocodigo.vercel.app)
-[![Code](https://img.shields.io/badge/Code-gray?style=for-the-badge&logo=github)](https://github.com/Jotis86/cerebro_codigo)
+[![PyPI](https://img.shields.io/badge/PyPI-gray?style=for-the-badge&logo=pypi&logoColor=white)](https://pypi.org/project/dgt-cli/)
+[![Code](https://img.shields.io/badge/Code-gray?style=for-the-badge&logo=github)](https://github.com/Jotis86/dgt_cli)
 
-Three interactive lessons, in Spanish, on LLMs, RAG and machine learning. Built with data from a real model, with Python exercises that run in the browser.
+An MCP server and CLI over public data from the DGT, Spain's traffic authority: incidents, your route, or whether your car can enter a city. No API key needed.
 
-![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54)
-![Pyodide](https://img.shields.io/badge/Pyodide-306998?style=flat-square)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square)
+![MCP](https://img.shields.io/badge/MCP-191919?style=flat-square&logo=modelcontextprotocol&logoColor=white)
+![Typer](https://img.shields.io/badge/Typer-000000?style=flat-square)
+![HTTPX](https://img.shields.io/badge/HTTPX-1F2937?style=flat-square)
+![uv](https://img.shields.io/badge/uv-DE5FE9?style=flat-square&logo=uv&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+
+<br clear="left">
+
+### naturgy-cli
+> Command-line client for your own Naturgy España account.
+
+<a href="https://github.com/Jotis86/naturgy_cli"><img align="left" width="150" src="https://raw.githubusercontent.com/Jotis86/Jotis86/main/images/naturgy.png" alt="naturgy-cli" /></a>
+
+[![Code](https://img.shields.io/badge/Code-gray?style=for-the-badge&logo=github)](https://github.com/Jotis86/naturgy_cli)
+
+Check bills, energy usage or your virtual battery with one command instead of a dozen clicks. It returns clean JSON, so AI agents like Claude Code can use it too.
+
+![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54)
+![Typer](https://img.shields.io/badge/Typer-000000?style=flat-square)
+![HTTPX](https://img.shields.io/badge/HTTPX-1F2937?style=flat-square)
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white)
+![uv](https://img.shields.io/badge/uv-DE5FE9?style=flat-square&logo=uv&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
 
 <br clear="left">
 
@@ -71,21 +89,22 @@ Upload a CSV, explore it, train models and make predictions without writing code
 
 <br clear="left">
 
-### naturgy-cli
-> Command-line client for your own Naturgy España account.
+### Cerebro y Código
+> Interactive lessons on how AI works inside.
 
-<a href="https://github.com/Jotis86/naturgy_cli"><img align="left" width="150" src="https://raw.githubusercontent.com/Jotis86/Jotis86/main/images/naturgy.png" alt="naturgy-cli" /></a>
+<a href="https://cerebrocodigo.vercel.app"><img align="left" width="150" src="https://raw.githubusercontent.com/Jotis86/Jotis86/main/images/cerebroycodigo.png" alt="Cerebro y Código" /></a>
 
-[![Code](https://img.shields.io/badge/Code-gray?style=for-the-badge&logo=github)](https://github.com/Jotis86/naturgy_cli)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-gray?style=for-the-badge&logo=vercel)](https://cerebrocodigo.vercel.app)
+[![Code](https://img.shields.io/badge/Code-gray?style=for-the-badge&logo=github)](https://github.com/Jotis86/cerebro_codigo)
 
-Check bills, energy usage or your virtual battery with one command instead of a dozen clicks. It returns clean JSON, so AI agents like Claude Code can use it too.
+Three interactive lessons, in Spanish, on LLMs, RAG and machine learning. Built with data from a real model, with Python exercises that run in the browser.
 
+![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54)
-![Typer](https://img.shields.io/badge/Typer-000000?style=flat-square)
-![HTTPX](https://img.shields.io/badge/HTTPX-1F2937?style=flat-square)
-![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white)
-![uv](https://img.shields.io/badge/uv-DE5FE9?style=flat-square&logo=uv&logoColor=white)
-![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+![Pyodide](https://img.shields.io/badge/Pyodide-306998?style=flat-square)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square)
 
 <br clear="left">
 
