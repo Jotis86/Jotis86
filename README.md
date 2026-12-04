@@ -6,40 +6,88 @@
 <br>
 <br>
 
-![bye](https://readme-typing-svg.herokuapp.com?font=Reenie+Beanie&size=40&pause=1000&color=FFCF02&width=500&lines=Hi,+I'm+Juan+Duran!;AI+Engineer;Building+Production+AI+Systems;Let's+Ship+Some+AI!)
+![Hi](https://readme-typing-svg.herokuapp.com?font=Reenie+Beanie&size=40&pause=1000&color=FFCF02&width=500&lines=Hi,+I'm+Juan+Duran!;AI+Engineer;Building+Production+AI+Systems;Let's+Ship+Some+AI!)
 
-**AI Engineer** · Vigo, Spain
-
-[Website](https://jotisdev.vercel.app/en/) · [LinkedIn](https://www.linkedin.com/in/juan-duran-bon) · [X](https://x.com/Jotinsky86) · [Email](mailto:jotaduranbon@gmail.com)
-
-I spent a few years as a data analyst before moving into AI, and these days I build things with LLMs that are meant to run in production, not just in a notebook.
+I'm an AI Engineer based in Vigo, Spain. I spent a few years as a data analyst before moving into AI, and these days I build things with LLMs that are meant to run in production, not just in a notebook.
 
 Most of my work is in Python: RAG systems, AI agents, and the APIs around them (FastAPI, Django), plus the less glamorous parts like Docker, CI/CD and monitoring that keep everything running.
 
-## Projects
+[![Website](https://img.shields.io/badge/Website-5A36E0?logo=googlechrome&logoColor=fff&style=for-the-badge)](https://jotisdev.vercel.app/en/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/juan-duran-bon)
+[![X](https://img.shields.io/badge/X-000000?logo=x&logoColor=fff&style=for-the-badge)](https://x.com/Jotinsky86)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?logo=gmail&logoColor=fff&style=for-the-badge)](mailto:jotaduranbon@gmail.com)
 
-**[Cerebro y Código](https://cerebrocodigo.vercel.app)** · [code](https://github.com/Jotis86/cerebro_codigo)<br>
-Three interactive lessons, in Spanish, on how LLMs, RAG and machine learning work inside.<br>
-`Astro` `React` `TypeScript` `Pyodide`
+## 💻 Tech Stack
 
-**[FridAI](https://fridai-web.vercel.app)** · [code](https://github.com/Jotis86/Fridai_web)<br>
-Train machine learning models on your own CSV without writing code. Your data never leaves the browser.<br>
-`React` `TypeScript` `Pyodide` `scikit-learn`
+![Python](https://img.shields.io/badge/Python-367go=python&logoColor=ffdd54)
+![LangChain](https://img.shields.io/badge/LangChain-0A0A0A?style=for-the-badge)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge)
+![Anthropic](https://img.shields.io/badge/Anthropic-191919?style=for-the-badge&logo=anthropic&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Django](https://img.shields.io/badge/Django-0C4go=django&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-3B2F63?style=for-the-badge)
+![Docker](https://img.shields.io/badge/Docker-249go=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
 
-**[naturgy-cli](https://github.com/Jotis86/naturgy_cli)**<br>
-Unofficial CLI to check your Naturgy energy account, with JSON output for scripts and AI agents.<br>
-`Python` `Typer` `HTTPX` `Pydantic`
+## 🌟 Featured Projects
 
-**[Brain and Code ChatBot](https://github.com/Jotis86/RAG_CerebroyCodigo)** · [video](https://drive.google.com/file/d/1bLEdyzwPY0-zjQsOrm3cv24OhO5OfS-s/view)<br>
-RAG chatbot that answers questions about an educational repository and shows its sources.<br>
-`LangChain` `Cohere` `ChromaDB` `Streamlit`
+### Cerebro y Código
+> Interactive lessons on how AI works inside.
 
-**[Memoria Activa](https://github.com/Jotis86/Alzheimer-Project)** · [video](https://drive.google.com/file/d/1hChbk2N_k-VoYYuiO0aixYORD4OF1Gmy/view)<br>
-Early Alzheimer's detection and support: ML models, an app, a chatbot and an Alexa skill.<br>
-`TensorFlow` `scikit-learn` `Cohere` `Alexa`
+<a href="https://cerebrocodigo.vercel.app"><img align="left" width="150"
+src="https://github.com/Jotis86/Images/raw/main/crebro y Código" /></a>
 
-## Stack
+[![Live Demo](https://img.shields.io/badge/🚀%20Live%20Demo-gray?style=for-the-badge)](https://cerebrocodigo.vercel.app)
+[![Code](https://img.shields.io/badge/Code-gray?style=for-the-badge&logo=github)](https://github.com/Jotis86/cerebro_codigo)
 
-**AI:** Python, LangChain, Hugging Face, PyTorch, OpenAI, Anthropic<br>
-**Backend:** FastAPI, Django, PostgreSQL, Pinecone, ChromaDB<br>
-**Infrastructure:** Docker, GitHub Actions, Linux
+Three interactive lessons, in Spanish, on LLMs, RAG and machine learning. Built with data from a real model, with Python exercises that run in the browser.
+
+![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Pyodide](https://img.shields.io/badge/Pyodide-306998?style=flat-square)
+
+<br clear="left">
+
+### FridAI
+> No-code machine learning that runs entirely in
+
+<a href="https://github.com/Jotis86/naturgy_cli"><img align="left" width="150" src="https://github.com/Jotis86/Images/raw/main/naturgy.png" alt="naturgy-cli" /></a>
+
+[![Code](https://img.shields.io/badge/Code-gray?style=for-the-badge&logo=github)](https://github.com/Jotis86/naturgy_cli)
+
+Check bills, energy usage or your virtual battery with one command instead of a dozen clicks. It returns clean JSON, so AI agents like Claude Code can use it too.
+
+![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54)
+![Typer](https://img.shields.io/badge/Typer-000000?style=flat-square)
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white)
+
+
+### Memoria Activa
+> Early Alzheimer's detection and support.
+
+<a href="https://github.com/Jotis86/Alzheimer-Project"><img align="left" width="150" src="https://github.com/Jotis86/Images/raw/main/image_3.jpeg" alt="Memoria Activa" /></a>
+
+[![Video](https://img.shields.io/badge/🎥%20Video-gray?style=for-the-badge)](https://drive.google.com/file/d/1hChbk2N_k-VoYYuiO0aixYORD4OF1Gmy/view)
+[![Code](https://img.shields.io/badge/Code-gray?style=for-the-badge&logo=github)](https://github.com/Jotis86/Alzheimer-Project)
+
+Machine learning and deep learning models, an appkill for patients and caregivers.
+
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+![Alexa](https://img.shields.io/badge/Alexa-232F3
+
+<br clear="left">
+
+## 🖥️ My Setup
+
+Hardware, software and configuration, all in my [setup repository](https://github.com/Jotis86/Setup).
+
+
+<a href="https://ko-fi.com/Jotis86"><img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Buy me a coffee" /></a>
+
+![Bye](https://readme-typing-svg.herokuapp.com?font=Reenie+Beanie&size=30&pause=1000&color=FFCF02&width=435&lines=With+love%2C;Juan+Duran+Bon;Thank+you+for+your+time;%F0%9F%92%9B)
+
+<img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" alt="" />
