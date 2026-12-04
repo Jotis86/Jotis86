@@ -12,35 +12,33 @@ I'm an AI Engineer based in Vigo, Spain. I spent a few years as a data analyst b
 
 Most of my work is in Python: RAG systems, AI agents, and the APIs around them (FastAPI, Django), plus the less glamorous parts like Docker, CI/CD and monitoring that keep everything running.
 
-[![Website](https://img.shields.io/badge/Website-5A36E0?logo=googlechrome&logoColor=fff&style=for-the-badge)](https://jotisdev.vercel.app/en/)
+[![Website](https://img.shields.io/badge/Website-5A36E0?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jotisdev.vercel.app/en/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/juan-duran-bon)
-[![X](https://img.shields.io/badge/X-000000?logo=x&logoColor=fff&style=for-the-badge)](https://x.com/Jotinsky86)
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?logo=gmail&logoColor=fff&style=for-the-badge)](mailto:jotaduranbon@gmail.com)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Jotinsky86)
 
 ## 💻 Tech Stack
 
-![Python](https://img.shields.io/badge/Python-367go=python&logoColor=ffdd54)
+![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![LangChain](https://img.shields.io/badge/LangChain-0A0A0A?style=for-the-badge)
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge)
 ![Anthropic](https://img.shields.io/badge/Anthropic-191919?style=for-the-badge&logo=anthropic&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Django](https://img.shields.io/badge/Django-0C4go=django&logoColor=white)
+![Django](https://img.shields.io/badge/Django-0C4B33?style=for-the-badge&logo=django&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 ![ChromaDB](https://img.shields.io/badge/ChromaDB-3B2F63?style=for-the-badge)
-![Docker](https://img.shields.io/badge/Docker-249go=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
 ## 🌟 Featured Projects
 
 ### Cerebro y Código
 > Interactive lessons on how AI works inside.
 
-<a href="https://cerebrocodigo.vercel.app"><img align="left" width="150"
-src="https://github.com/Jotis86/Images/raw/main/crebro y Código" /></a>
+<a href="https://cerebrocodigo.vercel.app"><img align="left" width="150" src="https://raw.githubusercontent.com/Jotis86/Jotis86/main/images/cerebroycodigo.png" alt="Cerebro y Código" /></a>
 
-[![Live Demo](https://img.shields.io/badge/🚀%20Live%20Demo-gray?style=for-the-badge)](https://cerebrocodigo.vercel.app)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-gray?style=for-the-badge&logo=vercel)](https://cerebrocodigo.vercel.app)
 [![Code](https://img.shields.io/badge/Code-gray?style=for-the-badge&logo=github)](https://github.com/Jotis86/cerebro_codigo)
 
 Three interactive lessons, in Spanish, on LLMs, RAG and machine learning. Built with data from a real model, with Python exercises that run in the browser.
@@ -52,9 +50,25 @@ Three interactive lessons, in Spanish, on LLMs, RAG and machine learning. Built 
 <br clear="left">
 
 ### FridAI
-> No-code machine learning that runs entirely in
+> No-code machine learning that runs entirely in your browser.
 
-<a href="https://github.com/Jotis86/naturgy_cli"><img align="left" width="150" src="https://github.com/Jotis86/Images/raw/main/naturgy.png" alt="naturgy-cli" /></a>
+<a href="https://fridai-web.vercel.app"><img align="left" width="150" src="https://raw.githubusercontent.com/Jotis86/Jotis86/main/images/frida.png" alt="FridAI" /></a>
+
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-gray?style=for-the-badge&logo=vercel)](https://fridai-web.vercel.app)
+[![Code](https://img.shields.io/badge/Code-gray?style=for-the-badge&logo=github)](https://github.com/Jotis86/Fridai_web)
+
+Upload a CSV, explore it, train models and make predictions without writing code. There is no server, so your data never leaves your device.
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+![Pyodide](https://img.shields.io/badge/Pyodide-306998?style=flat-square)
+
+<br clear="left">
+
+### naturgy-cli
+> Command-line client for your own Naturgy España account.
+
+<a href="https://github.com/Jotis86/naturgy_cli"><img align="left" width="150" src="https://raw.githubusercontent.com/Jotis86/Jotis86/main/images/naturgy.png" alt="naturgy-cli" /></a>
 
 [![Code](https://img.shields.io/badge/Code-gray?style=for-the-badge&logo=github)](https://github.com/Jotis86/naturgy_cli)
 
@@ -64,20 +78,37 @@ Check bills, energy usage or your virtual battery with one command instead of a 
 ![Typer](https://img.shields.io/badge/Typer-000000?style=flat-square)
 ![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white)
 
+<br clear="left">
+
+### Brain and Code ChatBot
+> A RAG chatbot over an educational repository.
+
+<a href="https://github.com/Jotis86/RAG_CerebroyCodigo"><img align="left" width="150" src="https://raw.githubusercontent.com/Jotis86/Jotis86/main/images/chatbot.png" alt="Brain and Code ChatBot" /></a>
+
+[![Video Demo](https://img.shields.io/badge/Video%20Demo-gray?style=for-the-badge)](https://drive.google.com/file/d/1bLEdyzwPY0-zjQsOrm3cv24OhO5OfS-s/view)
+[![Code](https://img.shields.io/badge/Code-gray?style=for-the-badge&logo=github)](https://github.com/Jotis86/RAG_CerebroyCodigo)
+
+Ask a question and it finds the relevant content, answers with it and shows you the sources.
+
+![LangChain](https://img.shields.io/badge/LangChain-1F2937?style=flat-square)
+![Cohere](https://img.shields.io/badge/Cohere-39594D?style=flat-square)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-3B2F63?style=flat-square)
+
+<br clear="left">
 
 ### Memoria Activa
 > Early Alzheimer's detection and support.
 
-<a href="https://github.com/Jotis86/Alzheimer-Project"><img align="left" width="150" src="https://github.com/Jotis86/Images/raw/main/image_3.jpeg" alt="Memoria Activa" /></a>
+<a href="https://github.com/Jotis86/Alzheimer-Project"><img align="left" width="150" src="https://raw.githubusercontent.com/Jotis86/Jotis86/main/images/memoria-activa.jpeg" alt="Memoria Activa" /></a>
 
-[![Video](https://img.shields.io/badge/🎥%20Video-gray?style=for-the-badge)](https://drive.google.com/file/d/1hChbk2N_k-VoYYuiO0aixYORD4OF1Gmy/view)
+[![Video Demo](https://img.shields.io/badge/Video%20Demo-gray?style=for-the-badge)](https://drive.google.com/file/d/1hChbk2N_k-VoYYuiO0aixYORD4OF1Gmy/view)
 [![Code](https://img.shields.io/badge/Code-gray?style=for-the-badge&logo=github)](https://github.com/Jotis86/Alzheimer-Project)
 
-Machine learning and deep learning models, an appkill for patients and caregivers.
+Machine learning and deep learning models, an app, a chatbot and an Alexa skill for patients and caregivers.
 
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-![Alexa](https://img.shields.io/badge/Alexa-232F3
+![Alexa](https://img.shields.io/badge/Alexa-232F3E?style=flat-square)
 
 <br clear="left">
 
@@ -85,6 +116,11 @@ Machine learning and deep learning models, an appkill for patients and caregiver
 
 Hardware, software and configuration, all in my [setup repository](https://github.com/Jotis86/Setup).
 
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Jotis86&theme=onedark" width="800" alt="GitHub profile" />
+</p>
 
 <a href="https://ko-fi.com/Jotis86"><img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Buy me a coffee" /></a>
 
