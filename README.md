@@ -45,7 +45,10 @@ Three interactive lessons, in Spanish, on LLMs, RAG and machine learning. Built 
 
 ![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54)
 ![Pyodide](https://img.shields.io/badge/Pyodide-306998?style=flat-square)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square)
 
 <br clear="left">
 
@@ -59,9 +62,12 @@ Three interactive lessons, in Spanish, on LLMs, RAG and machine learning. Built 
 
 Upload a CSV, explore it, train models and make predictions without writing code. There is no server, so your data never leaves your device.
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
 ![Pyodide](https://img.shields.io/badge/Pyodide-306998?style=flat-square)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 
 <br clear="left">
 
@@ -76,7 +82,10 @@ Check bills, energy usage or your virtual battery with one command instead of a 
 
 ![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54)
 ![Typer](https://img.shields.io/badge/Typer-000000?style=flat-square)
+![HTTPX](https://img.shields.io/badge/HTTPX-1F2937?style=flat-square)
 ![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white)
+![uv](https://img.shields.io/badge/uv-DE5FE9?style=flat-square&logo=uv&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
 
 <br clear="left">
 
@@ -90,9 +99,12 @@ Check bills, energy usage or your virtual battery with one command instead of a 
 
 Ask a question and it finds the relevant content, answers with it and shows you the sources.
 
+![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54)
 ![LangChain](https://img.shields.io/badge/LangChain-1F2937?style=flat-square)
 ![Cohere](https://img.shields.io/badge/Cohere-39594D?style=flat-square)
 ![ChromaDB](https://img.shields.io/badge/ChromaDB-3B2F63?style=flat-square)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
 <br clear="left">
 
@@ -106,8 +118,11 @@ Ask a question and it finds the relevant content, answers with it and shows you 
 
 Machine learning and deep learning models, an app, a chatbot and an Alexa skill for patients and caregivers.
 
+![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+![Cohere](https://img.shields.io/badge/Cohere-39594D?style=flat-square)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 ![Alexa](https://img.shields.io/badge/Alexa-232F3E?style=flat-square)
 
 <br clear="left">
