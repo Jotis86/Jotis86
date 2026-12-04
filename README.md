@@ -38,7 +38,6 @@ Most of my work is in Python: RAG systems, AI agents, and the APIs around them (
 
 <a href="https://github.com/Jotis86/dgt_cli"><img align="left" width="150" src="https://raw.githubusercontent.com/Jotis86/Jotis86/main/images/dgt.png" alt="dgt-cli" /></a>
 
-[![PyPI](https://img.shields.io/badge/PyPI-gray?style=for-the-badge&logo=pypi&logoColor=white)](https://pypi.org/project/dgt-cli/)
 [![Code](https://img.shields.io/badge/Code-gray?style=for-the-badge&logo=github)](https://github.com/Jotis86/dgt_cli)
 
 An MCP server and CLI over public data from the DGT, Spain's traffic authority: incidents, your route, or whether your car can enter a city. No API key needed.
