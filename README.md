@@ -34,13 +34,13 @@ Most of my work is in Python: RAG systems, AI agents, and the APIs around them (
 ## 🌟 Featured Projects
 
 ### dgt-cli
-> Ask Claude about traffic in Spain, with real data.
+> Command-line client for traffic data in Spain.
 
 <a href="https://github.com/Jotis86/dgt_cli"><img align="left" width="150" src="https://raw.githubusercontent.com/Jotis86/Jotis86/main/images/dgt.png" alt="dgt-cli" /></a>
 
 [![Code](https://img.shields.io/badge/Code-gray?style=for-the-badge&logo=github)](https://github.com/Jotis86/dgt_cli)
 
-An MCP server and CLI over public data from the DGT, Spain's traffic authority: incidents, your route, or whether your car can enter a city. No API key needed.
+Check incidents, your route, speed cameras or low-emission zones with one command, using public data from the DGT, Spain's traffic authority. It returns clean JSON and includes an MCP server, so AI agents like Claude Code can use it too.
 
 ![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54)
 ![MCP](https://img.shields.io/badge/MCP-191919?style=flat-square&logo=modelcontextprotocol&logoColor=white)
