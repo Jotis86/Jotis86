@@ -51,6 +51,24 @@ Check incidents, your route, speed cameras or low-emission zones with one comman
 
 <br clear="left">
 
+### correos-cli
+> Command-line client for Correos, Spain's postal service.
+
+<a href="https://github.com/Jotis86/correos-cli"><img align="left" width="150" src="https://raw.githubusercontent.com/Jotis86/Jotis86/main/images/correos.png" alt="correos-cli" /></a>
+
+[![Code](https://img.shields.io/badge/Code-gray?style=for-the-badge&logo=github)](https://github.com/Jotis86/correos-cli)
+
+Track your parcels and get alerts when they move, check a postcode before you send something, or find the nearest post office that is open now, with one command and no account. It returns clean JSON and includes an MCP server, so AI agents like Claude Code can use it too.
+
+![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54)
+![MCP](https://img.shields.io/badge/MCP-191919?style=flat-square&logo=modelcontextprotocol&logoColor=white)
+![Typer](https://img.shields.io/badge/Typer-000000?style=flat-square)
+![HTTPX](https://img.shields.io/badge/HTTPX-1F2937?style=flat-square)
+![uv](https://img.shields.io/badge/uv-DE5FE9?style=flat-square&logo=uv&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+
+<br clear="left">
+
 ### naturgy-cli
 > Command-line client for your own Naturgy España account.
 
