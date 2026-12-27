@@ -12,7 +12,7 @@ I'm an AI Engineer based in Vigo, Spain. I spent a few years as a data analyst b
 
 Most of my work is in Python: RAG systems, AI agents, and the APIs around them (FastAPI, Django), plus the less glamorous parts like Docker, CI/CD and monitoring that keep everything running.
 
-[![Website](https://img.shields.io/badge/Website-5A36E0?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jotisdev.vercel.app/en/)
+[![Website](https://img.shields.io/badge/Website-5A36E0?style=for-the-badge&logo=googlechrome&logoColor=white)](https://juanduranbon.es)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/juan-duran-bon)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Jotinsky86)
 
