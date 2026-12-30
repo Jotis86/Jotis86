@@ -129,10 +129,10 @@ Hardware, software and configuration, all in my [setup repository](https://githu
 </picture>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Jotis86&theme=onedark" height="180" alt="GitHub stats" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Jotis86&theme=onedark&utcOffset=1" height="180" alt="Productive time" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Jotis86&theme=onedark" width="49%" alt="GitHub stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Jotis86&theme=onedark&utcOffset=1" width="49%" alt="Productive time" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Jotis86&theme=onedark" width="760" alt="GitHub profile details" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Jotis86&theme=onedark" width="100%" alt="GitHub profile details" />
 </p>
