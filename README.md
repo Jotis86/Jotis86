@@ -37,47 +37,6 @@ Merged contributions to AI, data, and developer tooling projects:
 
 ## 🌟 Featured Projects
 
-### Cerebro y Código
-> Interactive lessons and free guides on how AI works inside.
-
-<a href="https://cerebrocodigo.vercel.app"><img align="left" width="150" src="https://raw.githubusercontent.com/Jotis86/Jotis86/main/images/cerebroycodigo.png" alt="Cerebro y Código" /></a>
-
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-gray?style=for-the-badge&logo=vercel)](https://cerebrocodigo.vercel.app)
-[![Web Code](https://img.shields.io/badge/Web%20Code-gray?style=for-the-badge&logo=github)](https://github.com/Jotis86/cerebro_codigo)
-[![PDF Guides](https://img.shields.io/badge/PDF%20Guides-gray?style=for-the-badge&logo=github)](https://github.com/Jotis86/CerebroyCodigo)
-
-Interactive lessons in Spanish on LLMs, RAG and machine learning — built with data from a real model and Python exercises running directly in the browser — alongside a repository of free PDF guides on Python, data, and AI.
-
-![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54)
-![Pyodide](https://img.shields.io/badge/Pyodide-306998?style=flat-square)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square)
-
-<br clear="left">
-
-### FridAI
-> No-code machine learning that runs entirely in your browser.
-
-<a href="https://fridai-web.vercel.app"><img align="left" width="150" src="https://raw.githubusercontent.com/Jotis86/Jotis86/main/images/frida.png" alt="FridAI" /></a>
-
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-gray?style=for-the-badge&logo=vercel)](https://fridai-web.vercel.app)
-[![Code](https://img.shields.io/badge/Code-gray?style=for-the-badge&logo=github)](https://github.com/Jotis86/Fridai_web)
-
-Upload a CSV, explore it, compare models, check data-quality warnings, train models, make predictions and export notebooks without writing code. There is no server, so your data never leaves your device.
-
-![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-![Pyodide](https://img.shields.io/badge/Pyodide-306998?style=flat-square)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-
-<br clear="left">
-
-## 🛠️ CLIs & MCP Servers
-
 ### dgt-cli
 > Real-time Spanish traffic data from the terminal — with a built-in MCP server.
 
@@ -132,8 +91,28 @@ Pull invoices, electricity/gas consumption, and virtual battery balances in one 
 
 <br clear="left">
 
+### FridAI
+> No-code machine learning that runs entirely in your browser.
+
+<a href="https://fridai-web.vercel.app"><img align="left" width="150" src="https://raw.githubusercontent.com/Jotis86/Jotis86/main/images/frida.png" alt="FridAI" /></a>
+
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-gray?style=for-the-badge&logo=vercel)](https://fridai-web.vercel.app)
+[![Code](https://img.shields.io/badge/Code-gray?style=for-the-badge&logo=github)](https://github.com/Jotis86/Fridai_web)
+
+Upload a CSV, explore it, compare models, check data-quality warnings, train models, make predictions and export notebooks without writing code. There is no server, so your data never leaves your device.
+
+![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+![Pyodide](https://img.shields.io/badge/Pyodide-306998?style=flat-square)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+
+<br clear="left">
+
 ## 📦 Earlier Projects
 
+- **[Cerebro y Código](https://github.com/Jotis86/cerebro_codigo)** ([Live Demo](https://cerebrocodigo.vercel.app) · [PDF Guides](https://github.com/Jotis86/CerebroyCodigo)) — Interactive lessons in Spanish on LLMs, RAG, and ML with in-browser Python exercises, plus free PDF guides (`Astro`, `React`, `TypeScript`, `Python`, `Pyodide`).
 - **[Brain and Code ChatBot](https://github.com/Jotis86/RAG_CerebroyCodigo)** ([Video Demo](https://drive.google.com/file/d/1bLEdyzwPY0-zjQsOrm3cv24OhO5OfS-s/view)) — RAG chatbot over an educational repository with source citations (`Python`, `LangChain`, `Cohere`, `ChromaDB`, `Streamlit`, `Docker`).
 - **[Memoria Activa](https://github.com/Jotis86/Alzheimer-Project)** ([Video Demo](https://drive.google.com/file/d/1hChbk2N_k-VoYYuiO0aixYORD4OF1Gmy/view)) — Early Alzheimer's detection and support: ML/DL models, web app, chatbot, and Alexa skill for patients and caregivers (`Python`, `TensorFlow`, `scikit-learn`, `Cohere`, `Streamlit`).
 
