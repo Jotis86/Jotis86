@@ -4,9 +4,13 @@ I'm an AI Engineer based in Vigo, Spain. I spent a few years as a data analyst b
 
 Most of my work is in Python: RAG systems, AI agents, and the APIs around them (FastAPI, Django), plus the less glamorous parts like Docker, CI/CD and monitoring that keep everything running.
 
+You can find me around here:
+
 [![Website](https://img.shields.io/badge/Website-5A36E0?style=for-the-badge&logo=googlechrome&logoColor=white)](https://juanduranbon.es)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/juan-duran-bon)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Jotinsky86)
+
+<br>
 
 ## 💻 Tech Stack
 
@@ -27,6 +31,8 @@ Most of my work is in Python: RAG systems, AI agents, and the APIs around them (
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
+<br>
+
 ## 🤝 Open Source Contributions
 
 Merged contributions to AI, data, and developer tooling projects:
@@ -34,6 +40,8 @@ Merged contributions to AI, data, and developer tooling projects:
 - **[Unstructured-IO/unstructured](https://github.com/Unstructured-IO/unstructured)** — Optional section-title metadata when chunking by title ([#5098](https://github.com/Unstructured-IO/unstructured/pull/5098)), resilient XLSX style parsing ([#5081](https://github.com/Unstructured-IO/unstructured/pull/5081)), and Windows-1252 email encoding fixes ([#5067](https://github.com/Unstructured-IO/unstructured/pull/5067), [#5051](https://github.com/Unstructured-IO/unstructured/pull/5051)).
 - **[zernio-dev/madison](https://github.com/zernio-dev/madison)** — Multiple fixes across ad-campaign logic, currency handling, CSV export, and chart rendering ([#4](https://github.com/zernio-dev/madison/pull/4), [#6](https://github.com/zernio-dev/madison/pull/6), [#9](https://github.com/zernio-dev/madison/pull/9), [#11](https://github.com/zernio-dev/madison/pull/11), [#13](https://github.com/zernio-dev/madison/pull/13)).
 - **[pugarte7/spanish-top-tech-companies](https://github.com/pugarte7/spanish-top-tech-companies)** — Salary percentile calculation and full range parsing for pay/experience ([#418](https://github.com/pugarte7/spanish-top-tech-companies/pull/418), [#419](https://github.com/pugarte7/spanish-top-tech-companies/pull/419)).
+
+<br>
 
 ## 🌟 Featured Projects
 
@@ -109,6 +117,7 @@ Upload a CSV, explore it, compare models, check data-quality warnings, train mod
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 
 <br clear="left">
+<br>
 
 ## 📦 Earlier Projects
 
@@ -116,9 +125,13 @@ Upload a CSV, explore it, compare models, check data-quality warnings, train mod
 - **[Brain and Code ChatBot](https://github.com/Jotis86/RAG_CerebroyCodigo)** ([Video Demo](https://drive.google.com/file/d/1bLEdyzwPY0-zjQsOrm3cv24OhO5OfS-s/view)) — RAG chatbot over an educational repository with source citations (`Python`, `LangChain`, `Cohere`, `ChromaDB`, `Streamlit`, `Docker`).
 - **[Memoria Activa](https://github.com/Jotis86/Alzheimer-Project)** ([Video Demo](https://drive.google.com/file/d/1hChbk2N_k-VoYYuiO0aixYORD4OF1Gmy/view)) — Early Alzheimer's detection and support: ML/DL models, web app, chatbot, and Alexa skill for patients and caregivers (`Python`, `TensorFlow`, `scikit-learn`, `Cohere`, `Streamlit`).
 
+<br>
+
 ## 🖥️ My Setup
 
 Hardware, software and configuration, all in my [setup repository](https://github.com/Jotis86/Setup).
+
+<br>
 
 ## 📊 GitHub Activity
 
@@ -134,5 +147,5 @@ Hardware, software and configuration, all in my [setup repository](https://githu
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Jotis86&theme=onedark" width="100%" alt="GitHub profile details" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Jotis86&theme=onedark" width="99%" alt="GitHub profile details" />
 </p>
