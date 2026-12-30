@@ -76,22 +76,61 @@ Upload a CSV, explore it, compare models, check data-quality warnings, train mod
 
 <br clear="left">
 
-### CLI & MCP Toolkit (Spain)
-> JSON-first Python CLIs and MCP servers built for both humans and AI agents.
+## 🛠️ CLIs & MCP Servers
 
-| Tool | What it does | MCP Server |
-| :--- | :--- | :---: |
-| **[dgt-cli](https://github.com/Jotis86/dgt_cli)** | Live traffic incidents, routes, speed cameras and low-emission zones from Spain's DGT (no API key). | ✅ |
-| **[correos-cli](https://github.com/Jotis86/correos-cli)** | Parcel tracking, alerts, postcodes, Citypaq lockers and open post offices for Correos (no account needed). | ✅ |
-| **[naturgy-cli](https://github.com/Jotis86/naturgy_cli)** | Invoices, energy consumption and virtual battery data from your Naturgy España account. | — |
+### dgt-cli
+> Real-time Spanish traffic data from the terminal — with a built-in MCP server.
+
+<a href="https://github.com/Jotis86/dgt_cli"><img align="left" width="150" src="https://raw.githubusercontent.com/Jotis86/Jotis86/main/images/dgt.png" alt="dgt-cli" /></a>
+
+[![Code](https://img.shields.io/badge/Code-gray?style=for-the-badge&logo=github)](https://github.com/Jotis86/dgt_cli)
+
+Query live incidents, route status, speed cameras, and low-emission zones directly from Spain's DGT public feeds with zero API keys. Outputs structured JSON and exposes an MCP server ready for AI agents.
 
 ![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54)
 ![MCP](https://img.shields.io/badge/MCP-191919?style=flat-square&logo=modelcontextprotocol&logoColor=white)
 ![Typer](https://img.shields.io/badge/Typer-000000?style=flat-square)
 ![HTTPX](https://img.shields.io/badge/HTTPX-1F2937?style=flat-square)
+![uv](https://img.shields.io/badge/uv-DE5FE9?style=flat-square&logo=uv&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+
+<br clear="left">
+
+### correos-cli
+> Parcel tracking and postal lookup for Correos, built for scripts and AI agents.
+
+<a href="https://github.com/Jotis86/correos-cli"><img align="left" width="150" src="https://raw.githubusercontent.com/Jotis86/Jotis86/main/images/correos.png" alt="correos-cli" /></a>
+
+[![Code](https://img.shields.io/badge/Code-gray?style=for-the-badge&logo=github)](https://github.com/Jotis86/correos-cli)
+
+Track shipments with status alerts, validate postcodes, and locate open post offices or Citypaq lockers without needing an account. JSON-first CLI with an integrated MCP server.
+
+![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54)
+![MCP](https://img.shields.io/badge/MCP-191919?style=flat-square&logo=modelcontextprotocol&logoColor=white)
+![Typer](https://img.shields.io/badge/Typer-000000?style=flat-square)
+![HTTPX](https://img.shields.io/badge/HTTPX-1F2937?style=flat-square)
+![uv](https://img.shields.io/badge/uv-DE5FE9?style=flat-square&logo=uv&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+
+<br clear="left">
+
+### naturgy-cli
+> Automated access to your Naturgy España energy account.
+
+<a href="https://github.com/Jotis86/naturgy_cli"><img align="left" width="150" src="https://raw.githubusercontent.com/Jotis86/Jotis86/main/images/naturgy.png" alt="naturgy-cli" /></a>
+
+[![Code](https://img.shields.io/badge/Code-gray?style=for-the-badge&logo=github)](https://github.com/Jotis86/naturgy_cli)
+
+Pull invoices, electricity/gas consumption, and virtual battery balances in one command instead of navigating a slow web portal. Clean JSON output designed for personal automation and agents.
+
+![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54)
+![Typer](https://img.shields.io/badge/Typer-000000?style=flat-square)
+![HTTPX](https://img.shields.io/badge/HTTPX-1F2937?style=flat-square)
 ![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white)
 ![uv](https://img.shields.io/badge/uv-DE5FE9?style=flat-square&logo=uv&logoColor=white)
 ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+
+<br clear="left">
 
 ## 📦 Earlier Projects
 
