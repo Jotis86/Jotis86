@@ -82,15 +82,16 @@ Track shipments with status alerts, validate postcodes, and locate open post off
 <br clear="left">
 
 ### naturgy-cli
-> Automated access to your Naturgy España energy account.
+> Automated access to your Naturgy España energy account — with a read-only MCP server.
 
 <a href="https://github.com/Jotis86/naturgy_cli"><img align="left" width="150" src="https://raw.githubusercontent.com/Jotis86/Jotis86/main/images/naturgy.png" alt="naturgy-cli" /></a>
 
 [![Code](https://img.shields.io/badge/Code-gray?style=for-the-badge&logo=github)](https://github.com/Jotis86/naturgy_cli)
 
-Pull invoices, electricity/gas consumption, and virtual battery balances in one command instead of navigating a slow web portal. Clean JSON output designed for personal automation and agents.
+Pull invoices, electricity/gas consumption, and virtual battery balances in one command instead of navigating a slow web portal. Clean JSON output with a built-in read-only MCP server for personal automation and AI agents.
 
 ![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54)
+![MCP](https://img.shields.io/badge/MCP-191919?style=flat-square&logo=modelcontextprotocol&logoColor=white)
 ![Typer](https://img.shields.io/badge/Typer-000000?style=flat-square)
 ![HTTPX](https://img.shields.io/badge/HTTPX-1F2937?style=flat-square)
 ![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white)
