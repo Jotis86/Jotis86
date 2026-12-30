@@ -112,6 +112,7 @@ Hardware, software and configuration, all in my [setup repository](https://githu
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Jotis86&theme=onedark" height="180" alt="GitHub stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Jotis86&theme=onedark&utcOffset=1" height="180" alt="Productive time" />
 </p>
 
 <p align="center">
